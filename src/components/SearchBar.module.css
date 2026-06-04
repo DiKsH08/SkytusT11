@@ -1,0 +1,31 @@
+.searchBar {
+  display: grid;
+  gap: 8px;
+  padding: 18px;
+  border: 1px solid #24262c;
+  border-radius: 8px;
+  background: #111217;
+  text-align: left;
+}
+
+.searchBar span {
+  color: #d6dce5;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.searchBar input {
+  width: 100%;
+  border: 1px solid #30333b;
+  border-radius: 6px;
+  background: #0a0a0a;
+  color: #ffffff;
+  font: inherit;
+  outline: none;
+  padding: 13px 14px;
+}
+
+.searchBar input:focus {
+  border-color: #1c69d4;
+  box-shadow: 0 0 0 3px rgba(28, 105, 212, 0.22);
+}

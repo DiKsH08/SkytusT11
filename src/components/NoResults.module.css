@@ -1,0 +1,21 @@
+.empty {
+  display: grid;
+  min-height: 260px;
+  place-items: center;
+  gap: 8px;
+  border: 1px solid #24262c;
+  border-radius: 8px;
+  background: #111217;
+  color: #ffffff;
+  padding: 28px;
+  text-align: center;
+}
+
+.empty h2,
+.empty p {
+  margin: 0;
+}
+
+.empty p {
+  color: #b9c0ca;
+}
